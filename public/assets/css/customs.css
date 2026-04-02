@@ -1,0 +1,88 @@
+.addcart_btm_popup {
+    position: fixed;
+    right: 0;
+    width: 55px;
+    z-index:1999;
+    height: 45px;
+    color: #000000;
+    transition: all ease-in 0.3s;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    text-decoration: none;
+    background: #ffffff;
+    top: 33%;
+    border: 1px solid white;
+    box-shadow: 0 0 5px rgba(4, 4, 4, 0.28);
+}
+
+.off-canvas-cart-wrapper.open {
+	right: 0;
+}
+
+.off-canvas-cart-wrapper {
+	box-shadow: -2px 0 12px 0 rgba(143, 143, 143, .38);
+	position: fixed;
+	top: 0;
+	right: -430px;
+	width: 420px;
+	height: 100%;
+	z-index: 999999;
+	background-color: #fff;
+	overflow: auto;
+	transition: all .3s linear;
+	padding: 20px;
+}
+.itemsCart{
+    display: none;
+}
+.cartItems{
+    color: #8a6d3b;
+    font-size: 21px;
+    font-weight: 600;
+}
+#fixed_cart_icon{
+    cursor:pointer;
+}
+.cart-product-total{
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.main-btn {
+	display: inline-block;
+	font-weight: 700;
+	text-align: center;
+	white-space: nowrap;
+	vertical-align: middle;
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+	border: 0;
+	padding: 0 30px;
+	font-size: 14px;
+	height: 50px;
+	line-height: 50px;
+	border-radius: 0;
+	color: #fff;
+	cursor: pointer;
+	z-index: 5;
+	-webkit-transition: all .4s linear;
+	-moz-transition: all .4s linear;
+	-ms-transition: all .4s linear;
+	-o-transition: all .4s linear;
+	transition: all .4s linear;
+	background-color: #232324;
+	text-transform: uppercase;
+}
+
+.delCard{
+   cursor:pointer;
+}
+
+ 
+

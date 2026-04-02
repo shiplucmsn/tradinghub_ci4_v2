@@ -1,0 +1,137 @@
+fieldset {
+    border: none;
+    
+}
+
+legend {
+    font-size: 18px;
+    margin: 0px;
+    padding: 10px 0px;
+    color: #f0ffff;
+    font-weight: bold;
+}
+/* 
+label {
+    display: block;
+    margin: 15px 0 5px;
+} */
+/* 
+input[type=text],
+input[type=password] {
+    width: 300px;
+    padding: 5px;
+    border: solid 1px #000;
+} */
+
+button,
+.prev,
+.next {
+      background-color: #1475ba;
+      padding: 7px 20px;
+      color: #fff;
+      text-decoration: none;
+      margin-top: 10px;
+ }
+
+button:hover,
+.prev:hover,
+.next:hover {
+    background-color: white;
+    color: #1475ba;
+    border: 1px solid #1475ba;
+    text-decoration: none;
+}
+
+button {
+    border: none;
+}
+
+#controls {
+    background: #eee;
+    box-shadow: 0 0 16px #999;
+    height: 30px;
+    position: fixed;
+    padding: 10px;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1
+}
+
+#controls h1 {
+    color: #666;
+    display: inline-block;
+    margin: 0 0 8px 0
+}
+
+#controls input[type=text] {
+    border-color: #999;
+    margin: 0 25px;
+    width: 120px
+}
+
+#steps {
+    margin: 0px;
+}
+
+.prev {
+    float: left
+}
+
+.next {
+    float: right
+}
+
+.steps {
+    list-style: none;
+    width: 100%;
+    overflow: hidden;
+    margin: 0;
+    padding: 0
+}
+
+.steps li {
+    color: white;
+    float: left;
+    padding: 5px 15px;
+    width: 33.33%;
+    transition: all .3s;
+    -moz-transition: all .3s;
+    -webkit-transition: all .3s;
+    -o-transition: all .3s
+}
+
+.steps li span {
+    font-size: 11px;
+    display: block
+}
+ 
+
+.breadcrumb {
+    height: 30px
+}
+
+.breadcrumb li {
+    background: #4b5561ba;
+    font-size: 14px
+}
+
+.breadcrumb li.current:after {
+    border-top: 18px solid transparent;
+    border-bottom: 18px solid transparent;
+    border-left: 6px solid #2dc2e4;
+    content: ' ';
+    position: absolute;
+    top: 0;
+    right: -6px
+}
+
+.breadcrumb li.current {
+    background: #2dc2e4;
+    color: #eee;
+    position: relative
+}
+
+.breadcrumb li:last-child:after {
+    border: none
+}

@@ -1,0 +1,88 @@
+Product Code,CATEGORY CODE,CATEGORY NAME,SUBCATEGORY NAME,Product Name ,Product Short Name,Supplier,Quantity,Measurement Amount,Measurement Type,Discount,Discount_type,Product_color,Product_size,SHORT DESCRIPTION,LONG DESCRIPTION,BAR CODE,Purchase Price,Sell Price,Main Image,Photo 1 ,Photo 2,Photo 3,Photo 4,MANUFACTURER,MANUFACTURER SKU,WEIGHT,LENGTH,WIDTH,HEIGHT,WARRANTY,AT,AA,AQ,AN,AV,AW,expired,product Video URL
+MBG-X299UD4,MB,Motherboards,Intel Socket 2066,Gigabyte X299 UD4 PRO,Gigabyte X299,30,100,1,13,0,1,"7,8,9,10","1,2,3",Gigabyte X299 UD4 PRO Ultra Durable ATX MB S2066 8xDDR4 5xPCIe 2xM.2 RAID Intel GbE LAN 8xSATA 6xUSB3.1 TB CF/SLI RGB ~GA-X299-AORUS-GAMING-3-PRO,"Gigabyte X299 UD4 Ultra Durable ATX MB S2066 8xDDR4 5xPCIe 2LAxM.2 RAID Intel GbE LAN 8xSATA 6xUSB3.1 Type-C Thunderbolt CF/SLI RGB Fusion
+
+Intel X299 Ultra Durable motherboard with RGB Fusion, Digital LED strip support, Dual M.2, 120dB SNR ALC1220, Intel Gaming LAN, USB 3.1 gen 2 Type-A
+
+Supports Intel® Core™ X-series Processor Family
+Quad Channel Non-ECC Unbuffered DDR4, 8 DIMMs
+Intel® Optane™ Memory Ready
+Intel® VROC ready
+ASMedia 3142 USB 3.1 Gen 2 with USB Type-A
+3-Way Graphics Support
+Server-Class Digital Power Design
+ALC1220 120dB SNR HD Audio with Smart Headphone AMP and WIMA audio capacitor
+RGB FUSION support Digital LED and RGBW Light Strips
+Smart Fan 5 features Multiple Temperature Sensors and Hybrid Fan Headers with FAN STOP
+Dual Ultra-Fast M.2 with PCIe Gen3 x4 interface
+NVMe PCIe Gen3 x4 U.2 support by optional adaptor
+Intel GbE LAN Gaming Network with cFosSpeed Internet Accelerator Software
+Anti-Sulfur Resistor Design
+Ultra Durable™ 25KV ESD and 15KV Surge LAN Protection
+Lightning-Fast Intel® Thunderbolt™ 3 AIC Support
+GIGABYTE UEFI DualBIOS™
+APP Center Including EasyTune™ and Cloud Station™ Utilities
+
+CPU	
+Support for Intel® Core™ X series processors in the LGA2066 package
+L3 cache varies with CPU
+(Please refer 'CPU Support List' for more information.)
+Chipset	
+Intel® X299 Express Chipset
+Memory	
+8 x DDR4 DIMM sockets supporting up to 128 GB of system memory.
+* Support for up to 512 GB of system memory when using Registered DIMMs.
+* Supported when using a 44-lane or 28-lane CPU (6-core or above).
+4 x DDR4 DIMM sockets supporting up to 64 GB of system memory.
+* Supported when using a 16-lane CPU (4-core).
+4 channel memory architecture.
+* Supported when using a 44-lane or 28-lane CPU (6-core or above).
+Dual channel memory architecture.
+Supported when using a 16-lane CPU (4-core).
+Support for DDR4 4333(O.C.) / 4266(O.C.) / 4133(O.C.) / 4000(O.C.) / 3866(O.C.) / 3800(O.C.) / 3733(O.C.) / 3666(O.C.) / 3600(O.C.)",4.72E+12,365,470.69,https://www.leadersystems.com.au/Images/MBG-X299UD4.jpg,,,,,Gigabyte,GA-X299-UD4-PRO,1.94,345,294,80,36,5,CALL,CALL,CALL,CALL,>5,10/10/2021,https://www.youtube.com/watch?v=fAL9uycNSac
+PSA-VP600P-PLUS,PS,Power Supplies,ATX/PS2,Antec VP600 ,Antec VP600 ,31,200,1,13,0,2,"7,8,9,10","1,2,3","Antec VP600 PLUS 600w PSU. 120mm Silent Fan, PLUS 2019 version. MEPS Compliant. 3 Years Warranty","The VP600P PLUS 2019 V2 is crafted for quality, performance and incredible value. This entry-level solution gives you everything you need in a power supply. No twinkly lights or glittery paint jobs - a 120 mm fan for effective and quiet cooling, dual +12V rails for amazingly stable power and heavy-duty protection circuitry for peace of mind, no matter how demanding your system. And it comes with all the assurance of Antec's AQ2 Antec Quality 3 year limited warranty. All the features, none of the waste: for builders that are strictly business, the VP600P V2 is strictly power.
+
+Continuous Power - Guaranteed 600W Continuous Power from Antec
+80 PLUS® 230V Standard Certified - Up to 85% efficient, to reduce your electricity bill
+AQ3 - Antec Quality 3 year warranty
+120mm Silent Fan
+Thermal Manager - An advanced low voltage fan control for optimal heat & noise management
+CircuitShield™ - Full suite of industrial grade protections: UVP/OVP/SCP/OPP/NLO
+Multi PCI-E - 2 PCI-E connectors for multiple GPU support",7.61E+11,68,105,https://www.leadersystems.com.au/Images/PSA-VP600P-PLUS.jpg,,,,,Antec,VP600P PLUS,1.5,150,140,86,36,1,CALL,CALL,CALL,CALL,2,10/10/2021,
+UPPS-PSCERT1000,UP,UPS & Board  Power Protection,Double Conversion UPS,Powershield Cennturion,Powershield,31,100,1,13,0,2,"7,8,9,10","1,2,3",Powershield Cennturion 1000VA Rack/Tower 880W UPS,"POWERSHIELD CENTURION RT
+
+As a true online double conversion UPS the Centurion RT is our highest single phase power density UPS. Boasting an output power factor of 0.9, this will fully protect mission critical devices as it can support larger loads than UPS products of an equal VA rating.
+ The Centurion RT has an energy saving Advanced ECO mode, which allows the unit to operate at very high efficiency, up to 98%. When the utility mains input voltage is within the ECO range the UPS saves energy by passing the mains supply directly through to the load, while the inverter continues to operate in a passive mode .
+
+Centurion RT
+
+Features:
+
+•True double-conversion
+•Output power factor 0.9
+•User-friendly and electronic easy-shift LCD display
+•Rack or Tower design
+•Advanced ECO mode for energy saving
+•Generator compatible
+•Programmable power management outlets
+•Emergency Power Off function (EPO)
+•Hot swappable battery design
+•Available in 1000, 2000 and 3000 VA models
+•Ideal for medium density power protectioncan be
+•Extra large charger",83-120343-02G,770,1356,https://www.leadersystems.com.au/Images/UPPS-PSCERT1000.jpg,,,,,PowerShield,PSCERT1000,20.9,700,565,209.8,24,CALL,1,CALL,CALL,CALL,CALL,10/10/2021,https://www.youtube.com/watch?v=fAL9uycNSac
+CFD-UF120,CF,Fan & Cooling Products,Case Fan 140mm,Deepcool Ultra Silent 120mm,Deepcool Ultra ,34,50,1,13,0,2,"7,8,9,10","1,2,3",Deepcool Ultra Silent 120mm x 25mm Ball Bearing Case Fan with Anti-Vibration Frame PWM,"Description No matter you are building a PC for gaming or multiple media, overheat always can be an issue. This nine vans fan can avoid the issue becoming a problem with an aerodynamic design to delivery sufficient airflow; Meanwhile, dual ball bearing ensures the fan has a smooth rotation and long lifespan.    SILENT OPERATION The main structure is made of plastic to maintain a strong structure. The outside is covered with soft and elastic TPE material, which can absorb the operating vibration maximally. These features together with dual ball bearing can keep the fan operating quietly.    HIGH PERFORMANCE This fan can push up to 66.3 CFM    PWM CONTROL Based on PWM control system, the fan speed is adjustable ranging from 500-1500 RPM reduces power consumption and noise level.",6.93E+12,13.02,21.95,https://www.leadersystems.com.au/Images/CFD-UF120.jpg,,,,,DEEPCOOL,TNP08354,0.256,125,195,41,12,CALL,CALL,CALL,CALL,CALL,CALL,10/10/2021,https://www.youtube.com/watch?v=fAL9uycNSac
+NHU-RD-5G31-AC,NH,Network - Enterprise,Antennas,Ubiquiti 5GHz,Ubiquiti,30,30,1,13,0,3,"7,8,9,10","1,2,3",Ubiquiti 5GHz AC RocketDish 31dBi,"The Ubiquiti RocketDish RD-5G31-AC is a Carrier Class 2x2 Bridge Dish Antenna that was designed to seamlessly integrate with RocketM radios (RocketM sold separately). 
+Pair the RocketM’s radio with the RocketDish antenna’s reach to create the endpoint of a high-performance, Point-to-Point (PtP) backhaul. On the right is one example of how the RocketDish can be deployed.
+Superior Performance 
+The Ubiquiti Research and Development team engineered the RocketDish RD-5G31-AC with high isolation and Front-to-Back (F/B) ratio. The main benefit is improved Signal-to-Noise Ratio (S/N or SNR). The improved F/B ratio and lower sidelobes reduce the interference from other transmitters in the area – potentially on the same tower. The improved S/N ratio allows a higher-order modulation to be used, for example, 128QAM rather than 16QAM. This in turn increases the number of bits per second for a fixed bandwidth, which is also known as the data rate.
+Because of its advanced engineering, the RocketDish RD-5G31-AC provides:
+• Enhanced co-location
+• Better performance
+• Additional range
+ 
+Innovative Mechanical Design
+• Ruggedized mounting The mounting bracket is designed to securely mount and maintain the position of the dish during harsh outdoor conditions.
+• Reduced weight The dish and mounting brackets are made of lightweight aluminum.
+• Convenient installation The bubble level allows for easy alignment.
+Weatherproof Design
+• Radome and shroud The included radome protects the inner components, while the metal shroud protects the cables and connectors from nature’s harshest elements.
+• Dish, mounting brackets, and fasteners For superior corrosion resistance, the dish and mounting brackets are power-coated, and the fasteners are made of stainless steel.",8.10E+11,430,599,https://www.leadersystems.com.au/Images/NHU-RD-5G31-AC.jpg,,,,,Ubiquiti,RD-5G31-AC,8.28,800,800,365,12,CALL,CALL,CALL,CALL,CALL,CALL,10/10/2021,https://www.youtube.com/watch?v=fAL9uycNSac

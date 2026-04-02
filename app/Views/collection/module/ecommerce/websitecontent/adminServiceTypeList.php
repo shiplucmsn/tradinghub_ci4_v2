@@ -1,0 +1,96 @@
+<script type="text/JavaScript">
+	function openPage1(pid,tablename,colid)
+{
+	var b = window.confirm('Are you sure, you want to Delete This ?');
+	if(b==true){
+		$.ajax({
+			   type: "GET",
+			   url: '<?php echo base_url()?>WebsiteTheme/deleteData/'+tablename+'/'+colid,
+			   data: "deleteId="+pid,
+			   success: function() {
+				  alert("Successfully Deleted");
+				  window.location.reload(true);
+				},
+				error: function() {
+				  alert("There was an error. Try again please!");
+				}
+		 });
+	}
+	else{
+	 return;
+	}
+	 
+}
+</script> 
+<div class="right_col" role="main">
+	<div class="">
+		<div class="clearfix"></div>
+		<div class="row">
+
+			<div class="col-md-12 col-sm-12 col-xs-12">
+				<?php echo form_open('', 'name="formUserSearch" id="form_check"');?>
+				<div class="x_panel">
+
+
+					<div class="x_title">
+						<h2>Total Service Type (<?php echo $web_servicetype->getNumRows();?>)</h2>
+						<h2 style="float:right">
+							<a href="<?php echo base_url('WebsiteTheme/adminServiceTypeCreate');?>"
+								class="btn btn-success">New Service Type</a>
+
+						</h2>
+						<div class="clearfix"></div>
+
+					</div>
+					<div class="x_content">
+						<div style="width:100%"><?php echo session()->getFlashdata('successMsg');?></div>
+						<div class="container">
+							<table class="table table-striped" width="100%">
+								<thead>
+									<tr>
+										<th>SI</th>
+										<th>Name</th>
+										 
+										<th>Action</th>
+									</tr>
+								</thead>
+								<tbody>
+									<?php
+									$i=0;
+                                    foreach($web_servicetype->getResult() as $value):
+									$id=$value->id;
+									$name=$value->name;
+									 
+									$i++;
+									?>
+									<tr>
+										<td><?php echo $i;?></td>
+										<td><?php echo $name; ?></td>
+										 
+										<td>
+											<a href="<?php echo base_url('WebsiteTheme/adminServiceTypeCreate/'.$id);?>"
+												class="btn btn-success btn-sm">
+												<span class="glyphicon glyphicon-edit"></span>
+											</a>
+											<a href="javascript:void();"
+												onclick="openPage1('<?php echo $id;?>','web_serviceType','id');"
+												class="btn btn-danger btn-sm">
+												<span class="glyphicon glyphicon-remove-circle"></span>
+											</a>
+										</td>
+									</tr>
+									<?php
+                                    endforeach;
+									?>
+
+								</tbody>
+							</table>
+						</div>
+					</div>
+				</div>
+				<?php echo form_close();?>
+			</div>
+		</div>
+
+
+	</div>

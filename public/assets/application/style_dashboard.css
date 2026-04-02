@@ -1,0 +1,299 @@
+
+/* ============================= Button Countinue Css================================== */
+@media screen and (max-width: 334px) {
+    .select_option_field_wrapper i {
+        position: absolute;
+        left: 42% !important;
+        bottom: 24px !important;
+    }
+    .employ_status_select i {
+        position: absolute;
+        right: 25% !important;
+        bottom: 42px !important;
+    }
+  }
+  @media screen and (max-width: 768px) {
+    .select_option_field_wrapper i {
+        position: absolute;
+        left: 51% !important;
+        bottom: 24px !important;
+    }
+    .employ_status_select i {
+        position: absolute;
+        right: 15% !important;
+        bottom: 23px !important;
+    }
+  }
+
+.submit_button {
+    display: block;
+    text-align: center;
+    margin: 50px auto 20px;
+    width: 350px;
+    color: rgb(255, 255, 255);
+    background: rgb(1, 122, 104);
+    border-radius: 10px;
+    padding: 15px 30px;
+    box-sizing: border-box;
+    text-decoration: none;
+    transition: all 0.35s ease 0s;
+    cursor: pointer;
+}
+
+.submit_button .btn {
+    font-family: SharpGroteskBook, sans-serif;
+    font-size: 18px;
+    color: #fff;
+}
+.submit_button:hover{
+    background: rgb(12, 11, 11);
+}
+
+/* ============================= Button Countinue Css================================== */
+
+
+/* purpose section css start  */
+.purpose{
+    position: relative;
+}
+.heading_titles {
+    /* display: flex; */
+    flex-direction: column;
+    -webkit-box-align: center;
+    align-items: center;
+    /* margin: 60px auto 30px; */
+    max-width: 770px;
+    padding-left: 10px;
+    padding-right: 20px;
+    box-sizing: border-box;
+    color: #005880b5;
+}
+
+.heading_title h1 {
+    font-family: SharpGroteskBook, sans-serif;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 35px;
+    text-align: center;
+    color: rgb(33, 33, 33);
+    margin-top: 40px;
+}
+
+.content_wrapper{
+    width: 100%;
+    padding: 10px;
+}
+.button_items{
+   
+        -webkit-box-align: center;
+        align-items: center;
+        border: 1px solid rgb(168, 168, 168);
+        border-radius: 10px;
+      
+        color: rgb(33, 33, 33);
+        text-align: center;
+        padding: 20px 15px;
+        transition: all 0.35s ease 0s;
+        width: 32%;
+        float: left;
+        margin: 5px;
+        
+}
+
+.button_items a .icon i{
+    width: 100%;
+    font-size: 130px;
+    color: rgb(1, 122, 104);
+}
+.button_items:hover{
+    color: rgb(255, 255, 255);
+    background: rgb(1, 122, 104);
+}
+.button_items:hover a .icon i{
+  
+    color: rgb(255, 255, 255);
+   
+}
+.button_items a p{
+  
+    color: rgb(17, 17, 17);
+    margin-top: 10px;
+    font-weight: 600;
+    font-size: 18px;
+}
+.button_items a {
+  
+    text-decoration: none;
+   
+}
+.button_items:hover a {
+  
+    text-decoration: none;
+   
+}
+.button_items:hover a p{
+
+    color: rgb(255, 255, 255);
+   
+}
+.maintainance_input_fild {
+    padding-bottom: 25px;
+    margin-bottom: 30px;
+    border-bottom: 2px solid rgb(197, 197, 197);
+}
+.category_wrapper{
+    border-bottom: 2px dashed rgb(197, 197, 197);
+    text-align: center;
+    margin: 40px 0px 30px;
+}
+.category_wrapper span{position: relative;
+top: 9px;
+background: rgb(255, 255, 255);
+padding: 0px 10px;
+}
+
+.fild_section {
+    display: flex;
+    width: 100%;
+    gap: 15px;
+    text-align: center;
+}
+.maintainance_button{
+        border: 1px solid rgb(168, 168, 168);
+        border-radius: 10px;
+        background: rgb(255, 255, 255);
+        color: rgb(33, 33, 33);
+        text-align: center;
+        padding: 15px 20px;
+        font-size: 18px;
+        line-height: 24px;
+        box-sizing: border-box;
+        transition: all 0.35s ease 0s;
+        width: 45%;
+}
+.registration_button{
+    border: 1px solid rgb(168, 168, 168);
+    border-radius: 10px;
+    background: rgb(255, 255, 255);
+    color: rgb(33, 33, 33);
+    text-align: center;
+    padding: 15px 20px;
+    font-size: 18px;
+    line-height: 24px;
+    box-sizing: border-box;
+    transition: all 0.35s ease 0s;
+    width: 45%;
+}
+.maintainance_button:hover{
+    background: rgb(1, 122, 104);
+
+}
+.maintainance_button:hover span{
+    color: #fff;
+    
+}
+.registration_button:hover{
+    background: rgb(1, 122, 104);
+}
+.registration_button:hover span{
+    color: #fff;
+    
+}
+/* amount page and purpose page Css  */
+
+/* Notification css start  */
+.panel-default>.panel-heading+.panel-collapse>.panel-body {
+    border-top-color: #ddd;
+    width: 90%;
+    /* margin-left: 30px; */
+    padding: 10px 45px;
+}
+.panel-group .panel {
+    margin-bottom: -8px !important;
+    /* border-radius: 4px; */
+}
+.panel-group {
+    margin-bottom: 20px;
+    width: 90% !important;
+    margin: 0 auto;
+}
+section.notification {
+    /* background: rgb(243 243 243); */
+    margin: 100px 0;
+    padding: 20px;
+    height: 100%;
+    width: 100%;
+}
+.notification_wrapper{
+    width: 80%;
+    margin: 0 auto;
+    background: #e6e0e0;
+    padding: 10px;
+}
+.icon_heading{
+    display: inline;
+}
+.icon_heading i{
+    font-size: 20px;
+    margin-right: 5px;
+}
+.icon_heading i span{
+    padding: 0 5px;
+    letter-spacing: 1px;
+    font-size: 14px;
+    text-transform: lowercase; 
+}
+.icon_heading .checkboxs {
+    display: block;
+    margin-left: 77%;
+    margin-right: 0;
+    position: absolute;
+}
+.icon_heading {
+    display: flex;
+    /* margin-right: 0; */
+}
+.panel-default>.panel-heading {
+    color: #333;
+    background-color: #ffffff !important;
+    border-color: #edecec !important;
+}
+.panel-default>.panel-heading+.panel-collapse>.panel-body {
+    border-top-color: #ddd;
+    width: 100%;
+}
+.panel-body p {
+    padding: 8px 50px 0px 6px;
+}
+
+/* Security Setting Page css  */
+.panel-group .panels+.panels {
+    margin-top: 10px;
+    background-color: #e0e0e0;
+}
+.panels .collapse.in {
+    display: block;
+    background: #ffffff;
+}
+
+/* .col-xs-12,.col-sm-12,.col-md-12,.col-lg-12{margin-bottom: 20px;} */
+.table_head_row {
+   
+    position: relative;
+}
+.table_head_row i:nth-child(2) {
+    margin-left: -11px;
+    margin-top: 8px;
+    position: absolute;
+    /* display: inline-table; */
+    display: inline;
+}
+.table_head_icon{
+    display: inline-block;
+}
+.header_wrapper{
+    display: flex;
+}
+.table_wrapper tr td i {
+    margin-right: 5px;
+}

@@ -1,0 +1,107 @@
+<div>
+	<script type="text/JavaScript">
+		function remove(pid,tablename,colid)
+  {
+	var b = window.confirm('Are you sure, you want to Delete This ?');
+	if(b==true){
+		$.ajax({
+			   type: "GET",
+			   url: '<?php echo base_url()?>administration/deleteData/'+tablename+'/'+colid,
+			   data: "deleteId="+pid,
+			   success: function() {
+				  alert("Successfully Delete");
+				  window.location.reload(true);
+				},
+				error: function() {
+				  alert("There was an error. Try again please!");
+				}
+		 });
+	}
+	else{
+	 return;
+	}
+	 
+}
+
+</script>
+
+	<script type="text/javascript">
+		$(document).ready(function () {
+			$('.date-picker').daterangepicker({
+				singleDatePicker: true,
+				calender_style: "picker_4"
+			}, function (start, end, label) {
+				console.log(start.toISOString(), end.toISOString(), label);
+			});
+		});
+
+	</script>
+	<div class="row">
+		<div class="col-lg-12" style="padding-bottom: 9px;margin: 10px 0 15px; border-bottom: 1px solid #eee;">
+			<?php echo session()->getFlashdata('successMsg');?>
+			<div class="col-md-6">
+				<h1>Total POS Manager (<?php echo $posmanager_list->getNumRows();?>)</h1>
+			</div>
+			<div class="col-md-6">
+				<a href="<?php echo base_url('posmanager/posmanager_registration');?>"
+					class="btn btn-success pull-right" style="margin-top: 30px;">New POS Manager</a>
+			</div>
+		</div>
+		<!-- /.col-lg-12 -->
+	</div>
+	<div class="row">
+		<div class="col-md-12 col-sm-12 col-xs-12">
+			<div class="x_panel">
+				<div class="x_content">
+					<table class="table table-striped">
+						<thead>
+							<tr>
+								<th>Name</th>
+								<th>Email</th>
+								<th>Mobile</th>
+								<th>Gender</th>
+								<th>Date</th>
+								<th>Action</th>
+							</tr>
+						</thead>
+						<tbody>
+							<?php
+								$i=0;
+								foreach($posmanager_list->getResult() as $value):
+								$posmanager_id=$value->id;
+								$managerName=$value->managerName;
+								$email=$value->email;
+								$posmanager_mobile=$value->posmanager_mobile;
+								$gender=$value->gender;
+								$date=$value->date;
+								$i++;
+							?>
+							<tr>
+
+								<td><?php echo $managerName; ?></td>
+								<td><?php echo $email; ?></td>
+								<td><?php echo $posmanager_mobile; ?></td>
+								<td><?php echo $gender?></td>
+								<td><?php echo $date?></td>
+								<td>
+									<a href="<?php echo base_url('posmanager/posmanager_registration/'.$posmanager_id);?>"
+										class="btn btn-default btn-sm">
+										<span class="glyphicon glyphicon-edit"></span> Edit
+									</a>
+									<a href="javascript:void();"
+										onclick="remove('<?php echo $posmanager_id;?>','posmanager','id');"
+										class="btn btn-default btn-sm">
+										<span class="glyphicon glyphicon-remove-circle"></span> Remove
+									</a>
+								</td>
+							</tr>
+							<?php
+							endforeach;
+							?>
+						</tbody>
+					</table>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>

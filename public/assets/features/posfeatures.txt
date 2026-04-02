@@ -1,0 +1,36 @@
+Configuration setup 
+
+1. product entry 
+2. product price 
+3. product category 
+4. proudct subcategory 
+5. product unit
+6. Item type 
+7. Sales person 
+
+
+Sales :
+1. sales report 
+2. Display sales status
+3. clerk wise sales status
+4. product sales with price 
+5. Multiple sales  terminal 
+
+
+Reports 
+
+1. sales entry 
+2. sales return 
+3. Sales using bar code 
+4. Customer entry 
+5. Employee wise sales report 
+6. Weekly, monthly sales report 
+7. stock report 
+
+Admin Panel 
+
+1. administrative  control 
+2. User control 
+3. Employees scheduleing
+
+

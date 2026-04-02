@@ -1,0 +1,55 @@
+  @media only screen and (max-width: 768px) {   
+    .bussinesscat a {
+      color: #3e7cef;
+    }
+    .bussinesmobile a { 
+      color: #a56868;
+    }
+    .bussinesopenlocation p {
+      color: #a56868;
+    }
+    .bussinesopenlocation a {
+       color: #a56868;
+    }
+    .businesspadding{
+      padding:0;
+    }
+    .search-form {
+      padding: 15px;
+      border-radius: 4px;
+    }
+
+     
+    .searchpadding {
+      padding: 10;
+    }
+
+    .searchlocation {
+      padding: 10;
+    }
+
+    .searchbutton {
+      padding: 10;
+    }
+    .searchall{
+       background: none;
+       padding: 0;
+       border-radius: 0;
+    }
+    .businesslistdetails {
+      padding-left: 0px;
+    }
+  }
+ @media only screen and (max-width: 480px) {  
+.popupimg a img {
+    height: 100%  !important;
+    width: 100% !important;
+   }
+   .fotter-sochel ul li a {
+     font-size: 12px;
+     width: 29px;
+     height: 30px;
+     line-height: 30px;
+     margin-top: 30px;
+   }
+ }
