@@ -379,4 +379,16 @@ class IndexModel extends Model
         $builder->orderBy($orderId, $order);
         return $builder->get();
     }
+
+    public function dynamicselectqueryfirst($table = null, $field = null, $where = null)
+    {
+        $query = $this->db->query("SELECT {$field} FROM {$table} WHERE {$where}");
+        return $query->getRow();
+    }
+
+    public function dynamicselectqueryget($table = null, $field = null, $where = null)
+    {
+        $query = $this->db->query("SELECT {$field} FROM {$table} WHERE {$where}");
+        return $query->getResult();
+    }
 }
